@@ -1,0 +1,43 @@
+# Ezequiel García | Data, Applied AI & Automation
+
+Data analyst with 4+ years of professional experience in data integration, ETL, process automation and business intelligence. Economist, with two completed master's degrees in Economics and Development and Finance and Banking, and doctoral studies in Economics in progress (University of Seville).
+
+**Focus:** Python · SQL · pandas · ETL · Power BI · applied AI · model evaluation · quantitative research.
+
+I combine business understanding with engineering and quantitative methods. My personal software projects are developed with AI assistance, technical supervision, testing and iterative validation.
+
+## Selected case studies / Proyectos
+
+| Case study | Evidence and focus |
+| --- | --- |
+| [Data engineering & quality](cases/data-engineering.md) | ETL, APIs, validation, reporting |
+| [Semantic product matching](cases/semantic-matching.md) | NLP, embeddings, fine-tuning, retrieval evaluation |
+| [AUTO-5](cases/auto5.md) | Agent orchestration, review gates, execution controls |
+| [MagecQR](cases/magecqr.md) | Django, PostgreSQL, SaaS, testing and deployment |
+| [TRADONG & H40](cases/quantitative-research.md) | Quantitative research, systematic simulation, ML |
+| [PsicoMagec](cases/psicomagec.md) | Specialized workflow software, privacy, human review |
+| [Academic research](cases/academic-research.md) | Energy economics, multi-criteria decision analysis |
+
+## Reproducible examples
+
+Small, standalone examples using exclusively synthetic data. They are newly authored illustrations, not copies of professional or proprietary software.
+
+- [ETL and data quality](demos/etl.py)
+- [Ranked retrieval and evaluation](demos/retrieval.py)
+
+Run with Python 3.11+ (standard library only):
+
+```bash
+python -m unittest discover -s tests -v
+python -m demos.etl
+python -m demos.retrieval
+```
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ezequielamisadai/)
+
+This portfolio deliberately excludes employer data, internal models, credentials, clinical records and proprietary source code. Case studies describe scope and methodology; no unverified business or investment performance is claimed.
+
+*Disponible en España, con interés en datos, automatización, IA aplicada y análisis cuantitativo.*
+

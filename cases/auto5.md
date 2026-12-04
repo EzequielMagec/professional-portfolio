@@ -21,3 +21,5 @@ My role is project direction, technical requirements, AI-assisted development, s
 
 The original repository is private. This public description is intentionally high-level and contains no internal credentials, code or deployment configuration.
 
+## Independent example
+The [offline agent gate](../demos/agent_gate.py) illustrates a bounded workflow with fake providers, validation and review. It is not the AUTO-5 implementation.

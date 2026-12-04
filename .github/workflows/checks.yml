@@ -14,4 +14,4 @@ jobs:
       - run: python -m demos.etl
       - run: python -m demos.retrieval
       - run: python -m demos.sql_pipeline
-
+      - run: python -m demos.agent_gate

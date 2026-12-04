@@ -24,6 +24,7 @@ Small, standalone examples using exclusively synthetic data. They are newly auth
 
 - [ETL and data quality](demos/etl.py)
 - [Ranked retrieval and evaluation](demos/retrieval.py)
+- [SQLite pipeline: validation, CTE, window functions and reconciliation](demos/sql_pipeline.py)
 
 Run with Python 3.11+ (standard library only):
 
@@ -31,6 +32,7 @@ Run with Python 3.11+ (standard library only):
 python -m unittest discover -s tests -v
 python -m demos.etl
 python -m demos.retrieval
+python -m demos.sql_pipeline
 ```
 
 ## Contact

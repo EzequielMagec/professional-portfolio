@@ -26,6 +26,7 @@ Small, standalone examples using exclusively synthetic data. They are newly auth
 - [Ranked retrieval and evaluation](demos/retrieval.py)
 - [SQLite pipeline: validation, CTE, window functions and reconciliation](demos/sql_pipeline.py)
 - [Offline agent workflow: attempt budget, validation and review gate](demos/agent_gate.py)
+- [Supervised matching: training, disjoint holdout and two baselines](notebooks/semantic-matching-synthetic.ipynb)
 
 Run with Python 3.11+ (standard library only):
 
@@ -35,6 +36,7 @@ python -m demos.etl
 python -m demos.retrieval
 python -m demos.sql_pipeline
 python -m demos.agent_gate
+python -m demos.supervised_matching
 ```
 
 ## Contact

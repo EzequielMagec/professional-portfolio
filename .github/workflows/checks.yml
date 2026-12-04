@@ -15,3 +15,4 @@ jobs:
       - run: python -m demos.retrieval
       - run: python -m demos.sql_pipeline
       - run: python -m demos.agent_gate
+      - run: python -m demos.supervised_matching

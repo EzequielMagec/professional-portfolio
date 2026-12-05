@@ -41,9 +41,9 @@ python -m demos.supervised_matching
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ezequielamisadai/)
+[LinkedIn](https://www.linkedin.com/in/ezequielamisadai/) | [Portfolio en español](https://ezequielmagec.github.io/professional-portfolio/) | [English portfolio](https://ezequielmagec.github.io/professional-portfolio/en.html)
 
 This portfolio deliberately excludes employer data, internal models, credentials, clinical records and proprietary source code. Case studies describe scope and methodology; no unverified business or investment performance is claimed.
 
-*Disponible en España, con interés en datos, automatización, IA aplicada y análisis cuantitativo.*
+*Based in Seville; open to relocation within Spain and on-site, hybrid or remote roles. Disponible para trasladarme dentro de España.*
 

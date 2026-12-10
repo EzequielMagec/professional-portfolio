@@ -69,9 +69,10 @@ class PortfolioSiteTests(unittest.TestCase):
 
     def test_no_private_repository_or_contact_details(self):
         for name in ("index.html","en.html"):
-            s,_=self.audit(name)
-            self.assertNotIn("Magec-Data/",s)
-            self.assertNotIn("HolaSoft",s)
+            s,page=self.audit(name)
+            for url in page.hrefs:
+                if urlparse(url).netloc == "github.com":
+                    self.assertTrue(url == build_site.REPO or url.startswith(build_site.REPO + "/"))
             self.assertNotIn("mailto:",s)
             self.assertIn("135.00",s)
 

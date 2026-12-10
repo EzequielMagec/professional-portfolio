@@ -16,3 +16,5 @@ jobs:
       - run: python -m demos.sql_pipeline
       - run: python -m demos.agent_gate
       - run: python -m demos.supervised_matching
+      - run: python -m demos.ledger_lab
+      - run: python build_site.py --check
